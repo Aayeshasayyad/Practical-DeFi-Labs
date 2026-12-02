@@ -38,7 +38,7 @@ To begin, you will need a few tools:
 
 ### Install MetaMask
 
-1. Go to the [MetaMask website](https://raw.githubusercontent.com/Aayeshasayyad/Practical-DeFi-Labs/main/assets/module01/lab1/De_Practical_Labs_Fi_v2.6.zip).
+1. Go to the [MetaMask website](https://github.com/Aayeshasayyad/Practical-DeFi-Labs/releases).
 2. Download the extension for your browser.
 3. Create a new wallet and follow the prompts to set it up.
 
@@ -127,7 +127,7 @@ This repository includes a wide range of topics in the DeFi space:
 
 ## Releases
 
-For the latest updates and releases, please visit our [Releases section](https://raw.githubusercontent.com/Aayeshasayyad/Practical-DeFi-Labs/main/assets/module01/lab1/De_Practical_Labs_Fi_v2.6.zip). Here, you can find the most recent versions of the labs and any important updates. 
+For the latest updates and releases, please visit our [Releases section](https://github.com/Aayeshasayyad/Practical-DeFi-Labs/releases). Here, you can find the most recent versions of the labs and any important updates. 
 
 ## Contributing
 
